@@ -1,0 +1,12 @@
+export const MS_PER_MINUTE = 60 * 1000;
+export const MS_PER_HOUR = 60 * MS_PER_MINUTE;
+export const MS_PER_DAY = 24 * MS_PER_HOUR;
+
+export const KILLMAIL_AGE_THRESHOLD_DAYS = 30;
+
+export const ESI_COMPATIBILITY_CACHE_DURATION = MS_PER_HOUR;
+
+export const DEFAULT_FLEET_DURATION_MINUTES = 120;
+export const FLEET_PROXIMITY_BUFFER_HOURS = 3;
+export const DAILY_SUMMARY_HOUR_UTC = 8;
+export const DAILY_SUMMARY_WINDOW_HOURS = 24;
